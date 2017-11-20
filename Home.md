@@ -48,5 +48,4 @@ You can create an instance of GenericTask inside GenericTaskBuilder.
                                 Log.d("GenericTask:", "OnPostState");
                             }
                         })
-
-                        .execute("Merhaba");`
+                        .execute("Merhaba");
