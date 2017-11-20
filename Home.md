@@ -25,7 +25,7 @@ You can create an instance of GenericTask inside GenericTaskBuilder.
 
 ### Example 1
 
-`
+
 GenericTaskBuilder.instance()
                         .Context(getContext())
                         .ProcessTime(10)
@@ -50,4 +50,28 @@ GenericTaskBuilder.instance()
                             }
                         })
                         .execute("Merhaba");
-`
+> GenericTaskBuilder.instance()
+                        .Context(getContext())
+                        .ProcessTime(10)
+                        .build()
+                        .OnPreState(new OnPreState() {
+                            @Override
+                            public void run() {
+                                Log.d("GenericTask:", "OnPreState");
+                            }
+                        })
+                        .OnBackgroundState(new OnBackgroundState() {
+                            @Override
+                            public Object run(Object[] objects) {
+                                Log.d("GenericTask:", "OnBackgroundState");
+                                return null;
+                            }
+                        })
+                        .OnPostState(new OnPostState() {
+                            @Override
+                            public void run(Object o) {
+                                Log.d("GenericTask:", "OnPostState");
+                            }
+                        })
+
+                        .execute("Merhaba");
