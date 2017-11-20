@@ -25,7 +25,8 @@ You can create an instance of GenericTask inside GenericTaskBuilder.
 
 ### Example 1
 
-`GenericTaskBuilder.instance()
+`
+GenericTaskBuilder.instance()
                         .Context(getContext())
                         .ProcessTime(10)
                         .build()
@@ -49,3 +50,4 @@ You can create an instance of GenericTask inside GenericTaskBuilder.
                             }
                         })
                         .execute("Merhaba");
+'
